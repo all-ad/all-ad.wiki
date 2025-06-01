@@ -43,4 +43,3 @@ def main(client, customer_id):
                 f'"{row.campaign.name}" was found.'
             )
 
-
