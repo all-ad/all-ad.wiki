@@ -17,7 +17,7 @@ Google Ads API는 [거래 ID](https://support.google.com/google-ads/answer/6386
 - Google Ads UI에서 전환 세부정보를 클릭할 때 URL에 있는 **`ctId`** 매개변수에서 값을 가져옵니다.
 - **`conversion_action`** 보고서에서 Google Ads API에 [**`conversion_action.id`**](https://developers.google.com/google-ads/api/fields/v19/conversion_action?hl=ko#conversion_action.id)를 쿼리합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko#perl)**
+'''python
 
 ```
 def main(
