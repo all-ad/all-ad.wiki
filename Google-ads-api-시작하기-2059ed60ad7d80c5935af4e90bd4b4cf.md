@@ -36,7 +36,7 @@ FROM customer
 
 **코드 예**
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#perl)**
+'''python
 
 ```
 def main(client, customer_id):
@@ -130,7 +130,7 @@ API에서 새 전환 액션을 설정하는 가장 좋은 방법은 [아래의 
 - Google Ads API는 [**`counting_type`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionAction?hl=ko#counting_type)를 자동으로 [**`MANY_PER_CLICK`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionActionCountingTypeEnum.ConversionActionCountingType?hl=ko#many_per_click)로 설정합니다. 자세한 내용은 [전환 집계 옵션 정보](https://support.google.com/google-ads/answer/3438531?hl=ko)를 참고하세요.
 - Google Ads API는 [**`attribution_model_settings`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionAction?hl=ko#attribution_model_settings) 필드를 [**`AttributionModel`**](https://developers.google.com/google-ads/api/reference/rpc/v19/AttributionModelEnum.AttributionModel?hl=ko#google_search_attribution_data_driven)의 **`GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN`** 값으로 설정하여 기여 분석 모델을 [데이터 기반](https://support.google.com/google-ads/answer/6394265?hl=ko)으로 설정합니다. 기여 분석 모델에 대한 자세한 내용은 이 [고객센터 도움말](https://support.google.com/google-ads/answer/6259715?hl=ko)을 참고하세요.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/getting-started?hl=ko#perl)**
+'''python
 
 ```
 def main(client, customer_id):
