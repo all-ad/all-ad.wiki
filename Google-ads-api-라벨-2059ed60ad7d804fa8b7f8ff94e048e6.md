@@ -47,7 +47,7 @@
 
 다음은 캠페인 목록에 캠페인 라벨을 추가하는 방법을 보여주는 코드 예입니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/reporting/labels?hl=ko#perl)**
+'''python
 
 ```
 def main(client, customer_id, label_id, campaign_ids):
