@@ -45,3 +45,6 @@ def main(client, customer_id):
 
 
 
+[Facebook Instagram ads api 2049ed60ad7d80e4975de51b6f0d8cb8.md](https://github.com/user-attachments/files/20539343/Facebook.Instagram.ads.api.2049ed60ad7d80e4975de51b6f0d8cb8.md)
+
+[광고 캠페인 관리 2049ed60ad7d80a58671ff53100886c9.md](https://github.com/user-attachments/files/20539345/2049ed60ad7d80a58671ff53100886c9.md)
