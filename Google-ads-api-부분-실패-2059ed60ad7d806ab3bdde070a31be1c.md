@@ -8,7 +8,7 @@ Google Ads API에서는 유효한 작업을 커밋하고 실패한 작업은 오
 
 이 기능을 사용하려면 사용하려는 메서드의 **`partialFailure`** 매개변수를 설정합니다. 이는 클라이언트 라이브러리마다 약간 다를 수 있습니다. 예를 들어 **`MutateAdGroups`**를 사용하여 요청을 보낼 때 이 기능을 사용 설정하려면 다음을 실행합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#perl)**
+'''python
 
 ```
 mutate_ad_groups(customer_id, operations, partial_failure=True)
@@ -24,7 +24,7 @@ mutate_ad_groups(customer_id, operations, partial_failure=True)
 
 수정 작업을 만들고 평소와 같이 API를 호출합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#perl)**
+'''python
 
 ```
 def create_ad_groups(client, customer_id, campaign_id):
@@ -77,7 +77,7 @@ def create_ad_groups(client, customer_id, campaign_id):
 
 응답의 부분 실패 오류가 비어 있지 않은지 확인하여 반환된 응답에 부분 실패 오류가 포함되어 있는지 확인할 수 있습니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/partial-failures?hl=ko#perl)**
+'''python
 
 ```
 def is_partial_failure_error_present(response):
