@@ -1,1 +1,0 @@
-Google Ads에서는 광고주 및 광고주의 비즈니스에 가장 중요한 방식에 따라 [광고를 입찰](https://support.google.com/google-ads/answer/2459326?hl=ko)하는 다양한 방법을 제공합니다. 이 가이드에서는 Google Ads API에서 입찰 전략을 사용하기 위해 알아야 할 모든 사항을 설명합니다.
