@@ -82,7 +82,7 @@ SELECT
 
 이 예에서는 사용자 제공 데이터를 정규화하고 해싱하는 방법을 보여줍니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#perl)**
+'''python
 
 ```
 def normalize_and_hash_email_address(email_address):
@@ -139,7 +139,7 @@ def normalize_and_hash(s):
 전환 액션의 **`type`**는 **`UPLOAD_CLICKS`**여야 하며 클릭과 연결된 Google Ads 계정의 Google Ads 전환 고객에 있어야 합니다.**`conversion_value`**전환의 가치입니다.**`currency_codeconversion_value`**의 [통화 코드](https://developers.google.com/google-ads/api/data/codes-formats?hl=ko#currency_codes)입니다.**`consentClickConversion`** 객체의 [**`consent`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ClickConversion?hl=ko#consent) 필드를 채우는 것이 **매우** 좋습니다. 설정하지 않으면 전환 기여도를 부여할 수 없습니다.**`order_id`**전환의 거래 ID라고도 합니다. 이 입력란은 선택사항이지만 [조정](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments?hl=ko) 시 가져온 전환을 더 쉽게 참조할 수 있으므로 적극 권장됩니다. 가져오는 동안 설정하는 경우 조정 시 이를 사용해야 합니다. 거래 ID를 사용하여 중복 전환을 최소화하는 방법을 자세히 알아보려면 이 [고객센터 도움말](https://support.google.com/google-ads/answer/6386790?hl=ko)을 참고하세요.**`custom_variables`**[맞춤 전환 변수](https://developers.google.com/google-ads/api/docs/conversions/conversion-custom-variables?hl=ko)의 값입니다.
 Google Ads에서는 **`wbraid`** 또는 **`gbraid`**와 함께 맞춤 전환 변수를 지원하지 않습니다.**`conversion_environment`**이 전환이 기록된 환경을 나타냅니다. 예를 들면 **`APP`** 또는 **`WEB`**입니다.**`session_attributes_encoded` 및 `session_attributes_key_value_pairs`**세션 속성은 전환 기여 분석에 사용되는 집계된 식별자를 나타냅니다. 이는 클릭 식별자(예: GCLID 및 GBRAID) 및 리드 확보용 향상된 전환의 핵심인 사용자 제공 데이터와 함께 작동합니다. 세션 속성을 가져오는 방법에는 두 가지가 있습니다. 브라우저에서 JavaScript 코드로 생성된 인코딩된 토큰을 제공하거나 각 식별자에 개별 키-값 쌍을 제공하는 것입니다.
 캠페인 실적을 극대화하려면 가능하면 모든 전환과 함께 클릭 식별자, 사용자 제공 데이터, 세션 속성을 가져오는 것이 좋습니다.
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#perl)**
+'''python
 
 `# Set one of the session_attributes_encoded or
 # session_attributes_key_value_pairs fields if either are provided.
@@ -158,7 +158,7 @@ elif session_attributes_dict:
 
 이 예에서는 정규화되고 해싱된 사용자 제공 데이터를 **`ClickConversion`** 객체에 설정하는 방법을 보여줍니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#perl)**
+'''python
 
 ```
 # Extract user email and phone from the raw data, normalize and hash it,
@@ -228,7 +228,7 @@ if raw_record.get("phone") is not None:
 
 이 예에서는 **`ClickConversion`** 객체에 필요한 다른 필드를 설정하는 방법을 보여줍니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#perl)**
+'''python
 
 ```
 # Add details of the conversion.
@@ -286,7 +286,7 @@ elif session_attributes_dict:
 
 **`ClickConversion`** 객체를 채우고 요청을 구성한 후 가져오기를 제출할 수 있습니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-offline?hl=ko#perl)**
+'''python
 
 ```
 # Creates the conversion upload service client.
