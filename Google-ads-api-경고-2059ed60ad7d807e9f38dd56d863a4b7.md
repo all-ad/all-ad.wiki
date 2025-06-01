@@ -21,7 +21,7 @@ Google Ads API에서는 요청의 비차단 오류가 응답에서 반환되도�
 
 수정 작업을 만들고 평소와 같이 API를 호출합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#perl)**
+'''python
 
 ```
 # Constructs a request with partial failure enabled to add the operations
@@ -52,7 +52,7 @@ response = (
 
 모든 클라이언트 라이브러리는 이러한 오류 세부정보를 추출하는 유틸리티 함수를 제공하므로 위 단계를 처음부터 수행할 필요가 없습니다. 아래 코드 스니펫에서 예를 확인하세요.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#perl)**
+'''python
 
 ```
 def print_google_ads_failures(client, status):
@@ -86,7 +86,7 @@ def print_google_ads_failures(client, status):
 
 각 [클라이언트 라이브러리](https://developers.google.com/google-ads/api/docs/client-libs?hl=ko)의 **`Remarketing`** 폴더에는 이 기능을 사용하는 방법을 보여주는 다음 코드 예가 포함되어 있습니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/best-practices/warnings?hl=ko#perl)**
+'''python
 
 ```
 #!/usr/bin/env python
