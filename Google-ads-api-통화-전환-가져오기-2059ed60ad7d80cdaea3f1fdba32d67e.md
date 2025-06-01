@@ -44,7 +44,7 @@ Google Ads UI에 매핑하는 것은 **업로드** 전환 소스를 사용한 
 
 # 코드 예
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#perl)[cURL](https://developers.google.com/google-ads/api/docs/conversions/upload-calls?hl=ko#curl)**
+'''python
 
 ```
 def main(
