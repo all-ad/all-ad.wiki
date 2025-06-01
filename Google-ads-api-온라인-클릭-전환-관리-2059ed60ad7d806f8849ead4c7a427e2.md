@@ -70,7 +70,7 @@ SELECT
 - 전화번호는 [E164 표준](https://en.wikipedia.org/wiki/E.164)에 따른 형식으로 작성합니다.
 - **`gmail.com`** 및 **`googlemail.com`** 이메일 주소의 도메인 이름 앞에 있는 모든 마침표 (**`.`**)를 삭제합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#perl)**
+'''python
 
 ```
 def normalize_and_hash_email_address(email_address):
@@ -127,7 +127,7 @@ def normalize_and_hash(s):
 
 - 정규화되고 해싱된 사용자 데이터로 [**`user_identifiers`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionAdjustment?hl=ko#user_identifiers%5B%5D)를 채웁니다. 사용 가능한 사용자 식별자가 여러 개인 경우 최대 5개의 식별자마다 별도의 **`UserIdentifier`**를 만듭니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#perl)**
+'''python
 
 ```
 # Extracts user email, phone, and address info from the raw data, normalizes
@@ -241,7 +241,7 @@ if raw_record.get("first_name") is not None:
 - (선택사항) 가능하면 가장 정확한 측정을 위해 [**`gclid_date_time_pair`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionAdjustment?hl=ko#gclid_date_time_pair)을 채웁니다. 지정된 **`order_id`**로 전환이 발생한 날짜와 시간으로 **`conversion_date_time`**를 설정합니다. 시간대 오프셋을 포함하고 **`yyyy-mm-dd HH:mm:ss+|-HH:mm`** 형식을 사용합니다 (예: **`2022-01-01 19:32:45-05:00`**, 일광 절약 시간 무시).
 - (선택사항) 전환 및 개선사항이 모두 동일 기기 기여 분석으로 간주되거나 모두 교차 기기 기여 분석으로 간주되도록 원래 전환을 전송한 요청의 사용자 에이전트에 [**`user_agent`**](https://developers.google.com/google-ads/api/reference/rpc/v19/ConversionAdjustment?hl=ko#user_agent)를 설정합니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#perl)**
+'''python
 
 ```
 conversion_action_service = client.get_service("ConversionActionService")
@@ -277,7 +277,7 @@ if raw_record.get("user_agent"):
 
 **중요:** 향상된 전환은 원래 전환 후 24시간 이내에 가져와야 합니다. 시스템 시계 간의 차이로 인한 안전 마진을 확보하기 위해 24시간이 끝나기 최소 몇 분 전에 가져오는 것이 좋습니다.
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-online?hl=ko#perl)**
+'''python
 
 ```
 # Creates the conversion adjustment upload service client.
