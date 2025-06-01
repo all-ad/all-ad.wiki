@@ -66,7 +66,7 @@ Google Ads API를 사용하여 맞춤 변수가 있는 오프라인 매장 판�
 
 # 코드 예
 
-[**자바](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions?hl=ko#perl)**
+'''python
 
 ```
 #!/usr/bin/env python
