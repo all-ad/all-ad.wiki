@@ -1,0 +1,8 @@
+[[평균 일일 예산](https://support.google.com/google-ads/answer/6385083?hl=ko)](https://support.google.com/google-ads/answer/6385083?hl=ko)은 Google Ads 캠페인에 지출되는 금액을 관리하는 데 사용됩니다. 이 가이드에서는 Google Ads API에서 캠페인 예산을 사용하기 위해 알아야 할 모든 사항을 설명합니다.
+
+- [[예산 만들기](https://developers.google.com/google-ads/api/docs/campaigns/budgets/create-budgets?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/create-budgets?hl=ko)
+- 하나 이상의 캠페인과 [[예산을 공유](https://developers.google.com/google-ads/api/docs/campaigns/budgets/share-budgets?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/share-budgets?hl=ko)합니다.
+- 하나 이상의 캠페인에 [[예산을 할당](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko)
+- [[예산 삭제](https://developers.google.com/google-ads/api/docs/campaigns/budgets/remove-budgets?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/remove-budgets?hl=ko)
+- [[실적 추적하기](https://developers.google.com/google-ads/api/docs/campaigns/budgets/track-performance?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/track-performance?hl=ko)
+- [[제한사항 및 오류](https://developers.google.com/google-ads/api/docs/campaigns/budgets/restrictions-errors?hl=ko)](https://developers.google.com/google-ads/api/docs/campaigns/budgets/restrictions-errors?hl=ko)
