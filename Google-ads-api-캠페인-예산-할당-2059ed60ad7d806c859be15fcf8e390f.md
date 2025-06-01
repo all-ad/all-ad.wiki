@@ -10,7 +10,7 @@
 
 새 캠페인의 경우 [**`CampaignOperation.create`**](https://developers.google.com/google-ads/api/reference/rpc/v19/CampaignOperation?hl=ko#create)에서 [**`Campaign`**](https://developers.google.com/google-ads/api/reference/rpc/v19/Campaign?hl=ko) 객체의 [**`campaign_budget`**](https://developers.google.com/google-ads/api/reference/rpc/v19/Campaign?hl=ko#campaign_budget) 필드를 예산 리소스 이름으로 설정합니다(아래 코드 예 참고).
 
-[**자바](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#%EC%9E%90%EB%B0%94)[C#](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#c)[PHP](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#php)[Python](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#python)[Ruby](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#ruby)[Perl](https://developers.google.com/google-ads/api/docs/campaigns/budgets/assign-budgets?hl=ko#perl)**
+'''python
 
 ```
 # Create campaign.
