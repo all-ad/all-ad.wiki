@@ -13,15 +13,15 @@ API Token
 h0lsJQWr8PuCrme3dGeTgw
 
 Client id
-1067883615474-b47iu77vq|93u1ug46r8mf0tb2mqdgto.apps.googleusercontent.com
+1047362900010-d8heiq7g4sq3rm3qjr6uqagsri8cuep5.apps.googleusercontent.com
 
 Client id pw
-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
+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
 
 Google Ads Manager Api 
 AIzaSyAKfZiBO7FRFMkZRG5-3ZesU2KNpvqvK8I
 
-## 하단은 무시
+
 
 Google id/pw
 id : allofadvertisements@gmail.com
