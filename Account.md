@@ -6,9 +6,18 @@
 - [ADS 주소](https://ads.google.com)
 
 #### UI 기준
-- Client ID: `1047362900010-d8heiq7g4sq3rm3qjr6uqagsri8cuep5.apps.googleusercontent.com`
-- Client Secret: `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`
-- Developer Token: `h0lsJQWr8PuCrme3dGeTgw`
+**Client ID**: 
+```
+1047362900010-d8heiq7g4sq3rm3qjr6uqagsri8cuep5.apps.googleusercontent.com
+```
+**Client Secret**
+```
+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
+```
+**Developer Token**: 
+```
+h0lsJQWr8PuCrme3dGeTgw
+```
 
 ### 추가
 
