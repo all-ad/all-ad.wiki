@@ -7,6 +7,16 @@
 
 [amazon dev link](https://developer.amazon.com/apps-and-games/console/apps/list.html)
 
+**id**
+```
+allofadvertisements@gmail.com
+```
+**pw**
+```
+dkdldhqkrtm1!
+```
+2차 인증 필요함 연락주면 코드 dream
+
 **client id**
 ```
 amzn1.application-oa2-client.5d6593ce847e4b4ba62c0549b8b63f38
