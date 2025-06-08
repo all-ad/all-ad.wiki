@@ -2,8 +2,9 @@
 
 # test id
 
-##tiktok dev Id
-https://business-api.tiktok.com/portal/apps
+##t iktok dev Id
+
+[개발자 페이지 링크]( https://business-api.tiktok.com/portal/apps)
 
 **login id**
 ```
