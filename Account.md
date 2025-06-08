@@ -2,6 +2,25 @@
 
 # test id
 
+## amazon dev id
+**앱 생성중 아직 앱아이디 안나옴**
+
+[amazon dev link](https://developer.amazon.com/apps-and-games/console/apps/list.html)
+
+**client id**
+```
+amzn1.application-oa2-client.5d6593ce847e4b4ba62c0549b8b63f38
+```
+**client sec**
+```
+amzn1.oa2-cs.v1.8779616df0e9f9203cc85e83551e6e2733a49451b2d11e3c3fb7fa588b42cbe4
+```
+**profile id**
+```
+amzn1.application.63fe982779ae465b9ba6883751db50cd
+```
+
+
 ## tiktok dev Id
 
 [개발자 페이지 링크]( https://business-api.tiktok.com/portal/apps)
