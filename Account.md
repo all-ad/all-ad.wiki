@@ -2,6 +2,18 @@
 
 # test id
 
+##tiktok dev Id
+https://business-api.tiktok.com/portal/apps
+
+**login id**
+```
+allofadvertisements@gmail.com
+```
+**pw**
+```
+dkdldhqkrtm1!
+```
+
 ## Google ADS
 - [ADS 주소](https://ads.google.com)
 
