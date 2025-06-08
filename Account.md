@@ -2,7 +2,7 @@
 
 # test id
 
-##t iktok dev Id
+## tiktok dev Id
 
 [개발자 페이지 링크]( https://business-api.tiktok.com/portal/apps)
 
